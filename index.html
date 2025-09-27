@@ -1,0 +1,741 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Drezzupstores</title>
+    <link rel="stylesheet" href="styles.css" />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap"
+      rel="stylesheet" />
+  </head>
+  <body>
+    <!-- Loading Screen -->
+    <div id="loading-screen" class="loading-screen">
+      <div class="loading-content">
+        <div class="loading-logo">DREZZUP</div>
+        <div class="loading-bar">
+          <div class="loading-progress"></div>
+        </div>
+      </div>
+    </div>
+    <!-- Top Nav (ultra-narrow, square, Lucide icons) -->
+    <!-- Top Nav (ultra-narrow, square, Lucide icons) -->
+    <header class="nav">
+      <div class="nav__brand">Drezzupstores</div>
+
+      <!-- Desktop Nav Links -->
+      <nav class="nav__links" id="nav-links">
+        <a href="#hero" class="nav__link">
+          <i data-lucide="home"></i><span>Home</span>
+        </a>
+        <a href="#contact" class="nav__link">
+          <i data-lucide="phone"></i><span>Contact</span>
+        </a>
+        <button
+          class="nav__link cart-btn"
+          id="cart-icon-desktop"
+          aria-label="Open cart">
+          <i data-lucide="shopping-cart"></i>
+          <span id="cart-count" class="cart-count">0</span>
+        </button>
+      </nav>
+
+      <!-- Mobile Nav Icons -->
+      <div class="nav__mobile-icons">
+        <button
+          class="nav__link cart-btn"
+          id="cart-icon-mobile"
+          aria-label="Open cart">
+          <i data-lucide="shopping-cart"></i>
+          <span id="cart-count-mobile" class="cart-count">0</span>
+        </button>
+        <button class="nav__hamburger" id="hamburger" aria-label="Toggle menu">
+          <i data-lucide="menu"></i>
+        </button>
+      </div>
+    </header>
+    <!-- HERO with connecting-dot particles -->
+    <section id="hero" class="hero">
+      <div id="tsparticles"></div>
+      <div class="hero__content">
+        <h1>Drezzup. Drezzright.</h1>
+        <p>Minimal, sleak silhouettes for your wardrobes.</p>
+        <a href="#shop" class="btn btn--primary">Shop Collection</a>
+      </div>
+      <!-- Scroll Indicator -->
+      <div class="hero__scroll">
+        <i data-lucide="chevron-down"></i>
+        <span>Scroll to explore</span>
+      </div>
+    </section>
+    <section class="collections-bar">
+      <div class="collections-top">
+        <h2>Collections</h2>
+        <input
+          type="text"
+          id="search-bar"
+          placeholder="Search products..."
+          aria-label="Search products" />
+      </div>
+
+      <div class="categories-scroll">
+        <button class="category-btn active" data-category="all">All</button>
+        <button class="category-btn" data-category="tee">Tees</button>
+        <button class="category-btn" data-category="hoodie">Hoodies</button>
+        <button class="category-btn" data-category="pants">Shorts</button>
+        <button class="category-btn" data-category="shoes">Shoes</button>
+        <button class="category-btn" data-category="bags">Bags</button>
+        <button class="category-btn" data-category="caps">Caps</button>
+        <button class="category-btn" data-category="accessory">
+          Accessories
+        </button>
+      </div>
+    </section>
+
+    <!-- Best Sellers Section -->
+    <section id="best" class="section">
+      <div class="section__head">
+        <h2>Best Selling</h2>
+      </div>
+
+      <div class="grid products">
+        <!-- Tees -->
+
+        <article class="card product-card" data-category="shoes">
+          <button class="favorite-btn" aria-label="Add to favorites">
+            <i data-lucide="heart"></i>
+          </button>
+          <img
+            src="images\shoe10.jpeg"
+            alt="Nike Air Max"
+            class="product-img" />
+          <div class="product-body">
+            <h3>Nike Air Max</h3>
+            <p class="price">₵450</p>
+            <button
+              class="btn add-to-cart"
+              data-name="Nike Air Max"
+              data-price="450"
+              data-image="images\shoe10.jpeg">
+              Add to Cart
+            </button>
+          </div>
+        </article>
+
+        <article class="card product-card" data-category="shoes">
+          <button class="favorite-btn" aria-label="Add to favorites">
+            <i data-lucide="heart"></i>
+          </button>
+          <img
+            src="images\shoe16.jpeg"
+            alt="Adidas UltraBoost"
+            class="product-img" />
+          <div class="product-body">
+            <h3>Adidas UltraBoost</h3>
+            <p class="price">₵320</p>
+            <button
+              class="btn add-to-cart"
+              data-name="Adidas UltraBoost"
+              data-price="320"
+              data-image="images\shoe16.jpeg">
+              Add to Cart
+            </button>
+          </div>
+        </article>
+
+        <article class="card product-card" data-category="shoes">
+          <button class="favorite-btn" aria-label="Add to favorites">
+            <i data-lucide="heart"></i>
+          </button>
+          <img
+            src="images\shoe13.jpeg"
+            alt="Classic Hoodie"
+            class="product-img" />
+          <div class="product-body">
+            <h3>shoe13</h3>
+            <p class="price">₵300</p>
+            <button
+              class="btn add-to-cart"
+              data-name="shoe13"
+              data-price="300"
+              data-image="images\shoe13.jpeg">
+              Add to Cart
+            </button>
+          </div>
+        </article>
+
+        <article class="card product-card" data-category="shoes">
+          <button class="favorite-btn" aria-label="Add to favorites">
+            <i data-lucide="heart"></i>
+          </button>
+          <img src="images\shoe11.jpeg" alt="shoe11" class="product-img" />
+          <div class="product-body">
+            <h3>voilet shoe</h3>
+            <p class="price">₵400</p>
+            <button
+              class="btn add-to-cart"
+              data-name="voilet shoe"
+              data-price="400"
+              data-image="images\shoe11.jpeg">
+              Add to Cart
+            </button>
+          </div>
+        </article>
+
+        <article class="card product-card" data-category="shoes">
+          <button class="favorite-btn" aria-label="Add to favorites">
+            <i data-lucide="heart"></i>
+          </button>
+          <img
+            src="images\shoe10.jpeg"
+            alt="Nike Air Max"
+            class="product-img" />
+          <div class="product-body">
+            <h3>Nike Air Max</h3>
+            <p class="price">₵450</p>
+            <button
+              class="btn add-to-cart"
+              data-name="Nike Air Max"
+              data-price="450"
+              data-image="images\shoe10.jpeg">
+              Add to Cart
+            </button>
+          </div>
+        </article>
+
+        <article class="card product-card" data-category="shoes">
+          <button class="favorite-btn" aria-label="Add to favorites">
+            <i data-lucide="heart"></i>
+          </button>
+          <img
+            src="images\JPGSHOE.jpg"
+            alt="Nike Air Max1"
+            class="product-img" />
+          <div class="product-body">
+            <h3>Nike Air Max1</h3>
+            <p class="price">₵450</p>
+            <button
+              class="btn add-to-cart"
+              data-name="Nike Air Max1"
+              data-price="450"
+              data-image="images\JPGSHOE.jpg">
+              Add to Cart
+            </button>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <!-- Shop Section -->
+    <section id="shop" class="section">
+      <div class="section__head">
+        <h2>Shop New Arrivals</h2>
+      </div>
+
+      <div class="grid products">
+        <article class="card product-card" data-category="shoes">
+          <button class="favorite-btn" aria-label="Add to favorites">
+            <i data-lucide="heart"></i>
+          </button>
+          <img
+            src="images\JPGSHOE3.jpg"
+            alt="Nike Air Max 2"
+            class="product-img" />
+          <div class="product-body">
+            <h3>Nike Air Max 2</h3>
+            <p class="price">₵450</p>
+            <button
+              class="btn add-to-cart"
+              data-name="Nike Air Max 2"
+              data-price="450"
+              data-image="images\JPGSHOE3.jpg">
+              Add to Cart
+            </button>
+          </div>
+        </article>
+
+        <article class="card product-card" data-category="shoes">
+          <button class="favorite-btn" aria-label="Add to favorites">
+            <i data-lucide="heart"></i>
+          </button>
+          <img src="images\shoe 8.jpeg" alt="easy wear" class="product-img" />
+          <div class="product-body">
+            <h3>Easy wear</h3>
+            <p class="price">₵450</p>
+            <button
+              class="btn add-to-cart"
+              data-name="Easy wear"
+              data-price="250"
+              data-image="images\JPGSHOE.jpg">
+              Add to Cart
+            </button>
+          </div>
+        </article>
+
+        <article class="card product-card" data-category="shoes">
+          <button class="favorite-btn" aria-label="Add to favorites">
+            <i data-lucide="heart"></i>
+          </button>
+          <img src="images\shoe9.jpeg" alt="Nike pink" class="product-img" />
+          <div class="product-body">
+            <h3>Nike pink</h3>
+            <p class="price">₵450</p>
+            <button
+              class="btn add-to-cart"
+              data-name="Nike pink"
+              data-price="450"
+              data-image="images\shoe9.jpeg">
+              Add to Cart
+            </button>
+          </div>
+        </article>
+
+        <article class="card product-card" data-category="shoes">
+          <button class="favorite-btn" aria-label="Add to favorites">
+            <i data-lucide="heart"></i>
+          </button>
+          <img
+            src="images\shoe12.jpeg"
+            alt="Nike Air Max1"
+            class="product-img" />
+          <div class="product-body">
+            <h3>Nike reverse</h3>
+            <p class="price">₵500</p>
+            <button
+              class="btn add-to-cart"
+              data-name="Nike reverse"
+              data-price="500"
+              data-image="images\shoe12.jpeg">
+              Add to Cart
+            </button>
+          </div>
+        </article>
+
+        <article class="card product-card" data-category="shoes">
+          <button class="favorite-btn" aria-label="Add to favorites">
+            <i data-lucide="heart"></i>
+          </button>
+          <img src="images\shoe 6.png" alt="shoe Air Max" class="product-img" />
+          <div class="product-body">
+            <h3>shoe Air Max</h3>
+            <p class="price">₵450</p>
+            <button
+              class="btn add-to-cart"
+              data-name="shoe Air Max"
+              data-price="450"
+              data-image="images\shoe 6.png">
+              Add to Cart
+            </button>
+          </div>
+        </article>
+
+        <article class="card product-card" data-category="shoes">
+          <button class="favorite-btn" aria-label="Add to favorites">
+            <i data-lucide="heart"></i>
+          </button>
+          <img
+            src="images\Nike_V5_RNR_Denim_Mens_Shoes.jpg"
+            alt="Nike V5 RNR Denim"
+            class="product-img" />
+          <div class="product-body">
+            <h3>Nike V5 RNR Denim</h3>
+            <p class="price">₵1100</p>
+            <button
+              class="btn add-to-cart"
+              data-name="Nike V5 RNR Denim"
+              data-price="1100"
+              data-image="images\Nike_V5_RNR_Denim_Mens_Shoes.jpg">
+              Add to Cart
+            </button>
+          </div>
+        </article>
+
+        <!-- Pants -->
+        <article class="card product-card" data-category="pants">
+          <button class="favorite-btn" aria-label="Add to favorites">
+            <i data-lucide="heart"></i>
+          </button>
+          <img
+            src="images/Thumbnail-826385TSVO31083_Y.avif"
+            alt="Straight Pants — Ash"
+            class="product-img" />
+          <div class="product-body">
+            <h3>Straight Pants — Ash</h3>
+            <p class="price">₵70</p>
+            <button
+              class="btn add-to-cart"
+              data-name="Straight Pants — Ash"
+              data-price="70"
+              data-image="images/Thumbnail-826385TSVO31083_Y.avif">
+              Add to Cart
+            </button>
+          </div>
+        </article>
+
+        <!-- Accessories -->
+        <article class="card product-card" data-category="tee">
+          <button class="favorite-btn" aria-label="Add to favorites">
+            <i data-lucide="heart"></i>
+          </button>
+          <img
+            src="images/Thumbnail-850345TTVB61035_X.avif"
+            alt="Six-Panel shirt — Ivoryy"
+            class="product-img" />
+          <div class="product-body">
+            <h3>Six-Panel shirt — Ivory</h3>
+            <p class="price">₵30</p>
+            <button
+              class="btn add-to-cart"
+              data-name="Six-Panel shirt — Ivory"
+              data-price="30"
+              data-image="images/Thumbnail-850345TTVB61035_X.avif">
+              Add to Cart
+            </button>
+          </div>
+        </article>
+
+        <article class="card product-card" data-category="shoes">
+          <button class="favorite-btn" aria-label="Add to favorites">
+            <i data-lucide="heart"></i>
+          </button>
+          <img
+            src="images\Nike_Gato_Mens_Shoes.jpg"
+            alt="Nike Gato Mens"
+            class="product-img" />
+          <div class="product-body">
+            <h3>Nike Gato Mens</h3>
+            <p class="price">₵45</p>
+            <button
+              class="btn add-to-cart"
+              data-name="Nike Gato Mens"
+              data-price="45"
+              data-image="images\Nike_Gato_Mens_Shoes.jpg">
+              Add to Cart
+            </button>
+          </div>
+        </article>
+
+        <!-- Bags -->
+        <article class="card product-card" data-category="bags">
+          <button class="favorite-btn" aria-label="Add to favorites">
+            <i data-lucide="heart"></i>
+          </button>
+          <img
+            src="images\Prada_Re-Nylon_padded_woven_backpack.jpg"
+            alt="Leather Handbag"
+            class="product-img" />
+          <div class="product-body">
+            <h3>padded woven backpack</h3>
+            <p class="price">₵180</p>
+            <button
+              class="btn add-to-cart"
+              data-name="padded woven backpack"
+              data-price="180"
+              data-image="images\Prada_Re-Nylon_padded_woven_backpack.jpg">
+              Add to Cart
+            </button>
+          </div>
+        </article>
+
+        <!-- Hats -->
+        <article class="card product-card" data-category="caps">
+          <button class="favorite-btn" aria-label="Add to favorites">
+            <i data-lucide="heart"></i>
+          </button>
+          <img
+            src="images\This_is_a_Chicago_White_Sox_Authentic_On_Field_Gam.jpg"
+            alt="Baseball Cap"
+            class="product-img" />
+          <div class="product-body">
+            <h3>Baseball Cap</h3>
+            <p class="price">₵200</p>
+            <button
+              class="btn add-to-cart"
+              data-name="Baseball Cap"
+              data-price="200"
+              data-image="images\This_is_a_Chicago_White_Sox_Authentic_On_Field_Gam.jpg">
+              Add to Cart
+            </button>
+          </div>
+        </article>
+
+        <article class="card product-card" data-category="caps">
+          <button class="favorite-btn" aria-label="Add to favorites">
+            <i data-lucide="heart"></i>
+          </button>
+          <img
+            src="images\USC_Trojans_9FIFTY_Snapback_Hat.png"
+            alt="LA Dodgers Palm Taco Blue"
+            class="product-img" />
+          <div class="product-body">
+            <h3>LA Dodgers Palm Taco Blue</h3>
+            <p class="price">₵200</p>
+            <button
+              class="btn add-to-cart"
+              data-name="LA Dodgers Palm Taco Blue"
+              data-price="200"
+              data-image="images\USC_Trojans_9FIFTY_Snapback_Hat.png">
+              Add to Cart
+            </button>
+          </div>
+        </article>
+
+        <article class="card product-card" data-category="caps">
+          <button class="favorite-btn" aria-label="Add to favorites">
+            <i data-lucide="heart"></i>
+          </button>
+          <img
+            src="images\Detroit_Tigers_Basic_9FIFTY_Snapback_Hat.png"
+            alt="Snapback_Hat"
+            class="product-img" />
+          <div class="product-body">
+            <h3>Snapback_Hat</h3>
+            <p class="price">₵200</p>
+            <button
+              class="btn add-to-cart"
+              data-name="Snapback_Hat"
+              data-price="200"
+              data-image="images\Detroit_Tigers_Basic_9FIFTY_Snapback_Hat.png">
+              Add to Cart
+            </button>
+          </div>
+        </article>
+
+        <article class="card product-card" data-category="accessory">
+          <button class="favorite-btn" aria-label="Add to favorites">
+            <i data-lucide="heart"></i>
+          </button>
+          <img
+            src="images\D1_Milano_Polychrono_405mm.jpg"
+            alt="D1 Milano Polychrono 405mm"
+            class="product-img" />
+          <div class="product-body">
+            <h3>D1 Milano Polychrono 405mm</h3>
+            <p class="price">₵1000</p>
+            <button
+              class="btn add-to-cart"
+              data-name="D1 Milano Polychrono 405mm"
+              data-price="1000"
+              data-image="images\D1_Milano_Polychrono_405mm.jpg">
+              Add to Cart
+            </button>
+          </div>
+        </article>
+
+        <article class="card product-card" data-category="accessory">
+          <button class="favorite-btn" aria-label="Add to favorites">
+            <i data-lucide="heart"></i>
+          </button>
+          <img
+            src="images\Patek_Philippe_2017_Nautilus_40th_Anniversary_Limi.jpg"
+            alt="Rolex watch"
+            class="product-img" />
+          <div class="product-body">
+            <h3>Rolex watch</h3>
+            <p class="price">₵1000</p>
+            <button
+              class="btn add-to-cart"
+              data-name="Rolex watch"
+              data-price="1000"
+              data-image="images\Patek_Philippe_2017_Nautilus_40th_Anniversary_Limi.jpg">
+              Add to Cart
+            </button>
+          </div>
+        </article>
+
+        <article class="card product-card" data-category="accessory">
+          <button class="favorite-btn" aria-label="Add to favorites">
+            <i data-lucide="heart"></i>
+          </button>
+          <img
+            src="images\Audemars_Piguet_Royal_Oak_Perpetual_Calendar_41mm.jpg"
+            alt="Piguet Royal Oak Perpetual"
+            class="product-img" />
+          <div class="product-body">
+            <h3>Piguet Royal Oak Perpetual</h3>
+            <p class="price">₵1000</p>
+            <button
+              class="btn add-to-cart"
+              data-name="Piguet Royal Oak Perpetual"
+              data-price="1000"
+              data-image="images\Audemars_Piguet_Royal_Oak_Perpetual_Calendar_41mm.jpg">
+              Add to Cart
+            </button>
+          </div>
+        </article>
+
+        <article class="card product-card" data-category="accessory">
+          <button class="favorite-btn" aria-label="Add to favorites">
+            <i data-lucide="heart"></i>
+          </button>
+          <img
+            src="images\Emanuele_Bicocchi_small_gold_rope_chain_necklace.jpg"
+            alt="Rolex watch"
+            class="product-img" />
+          <div class="product-body">
+            <h3>Silver cross chain</h3>
+            <p class="price">869</p>
+            <button
+              class="btn add-to-cart"
+              data-name="Silver cross chain"
+              data-price="869"
+              data-image="images\Emanuele_Bicocchi_small_gold_rope_chain_necklace.jpg">
+              Add to Cart
+            </button>
+          </div>
+        </article>
+
+        <article class="card product-card" data-category="tee">
+          <button class="favorite-btn" aria-label="Add to favorites">
+            <i data-lucide="heart"></i>
+          </button>
+          <img
+            src="images/764235TTVF93364_X.avif"
+            alt="Blue tee shirt"
+            class="product-img" />
+          <div class="product-body">
+            <h3>Blue tee shirt</h3>
+            <p class="price">₵45</p>
+            <button
+              class="btn add-to-cart"
+              data-name="Blue tee shirt"
+              data-price="45"
+              data-image="images/764235TTVF93364_X.avif">
+              Add to Cart
+            </button>
+          </div>
+        </article>
+
+        <!-- Hoodies -->
+        <article class="card product-card" data-category="hoodie">
+          <button class="favorite-btn" aria-label="Add to favorites">
+            <i data-lucide="heart"></i>
+          </button>
+          <img
+            src="images/767877TSV889374_Z.avif"
+            alt="Zip Hoodie — Slate"
+            class="product-img" />
+          <div class="product-body">
+            <h3>Zip Hoodie — Slate</h3>
+            <p class="price">₵85</p>
+            <button
+              class="btn add-to-cart"
+              data-name="Zip Hoodie — Slate"
+              data-price="85"
+              data-image="images/767877TSV889374_Z.avif">
+              Add to Cart
+            </button>
+          </div>
+        </article>
+
+        <article class="card product-card" data-category="accessory">
+          <button class="favorite-btn" aria-label="Add to favorites">
+            <i data-lucide="heart"></i>
+          </button>
+          <img
+            src="images\David_Yurman_18kt_yellow_gold_Box_Chain_necklace_2.jpg"
+            alt="Rolex watch"
+            class="product-img" />
+          <div class="product-body">
+            <h3>gold chain</h3>
+            <p class="price">968</p>
+            <button
+              class="btn add-to-cart"
+              data-name="Silver chain"
+              data-price="968"
+              data-image="images\David_Yurman_18kt_yellow_gold_Box_Chain_necklace_2.jpg">
+              Add to Cart
+            </button>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <!-- Contact (Lucide icons) -->
+    <section id="contact" class="section contact">
+      <div class="section__head">
+        <h2>Contact</h2>
+      </div>
+      <div class="grid contact-grid">
+        <div class="contact-item">
+          <i data-lucide="phone"></i>
+          <div>
+            <h4>Phone</h4>
+            <p>+233 54 882 9295</p>
+          </div>
+        </div>
+        <div class="contact-item">
+          <i data-lucide="mail"></i>
+          <div>
+            <h4>Email</h4>
+            <p>hello@Drezzupstores.shop</p>
+          </div>
+        </div>
+        <div class="contact-item">
+          <i data-lucide="map-pin"></i>
+          <div>
+            <h4>Location</h4>
+            <p>Accra, Ghana</p>
+          </div>
+        </div>
+        <div class="contact-item">
+          <i data-lucide="instagram"></i>
+          <div>
+            <h4>Instagram</h4>
+            <p>@h4ileselasi</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Checkout Sidebar -->
+    <!-- Cart Sidebar -->
+    <aside id="checkout-sidebar" class="checkout">
+      <!-- Header -->
+      <div class="checkout__head">
+        <h3>Your Cart</h3>
+        <button id="close-checkout" class="close-btn" aria-label="Close cart">
+          <i data-lucide="x"></i>
+        </button>
+      </div>
+
+      <!-- Scrollable Cart Items -->
+      <div id="cart-items" class="checkout__list">
+        <p>Your cart is empty</p>
+      </div>
+
+      <!-- Totals -->
+      <div class="checkout__summary">
+        <div class="summary-row">
+          <span>Subtotal</span>
+          <span id="cart-subtotal">₵0.00</span>
+        </div>
+        <div class="summary-row">
+          <span>Delivery Fee</span>
+          <span id="cart-delivery">₵50.00</span>
+        </div>
+        <div class="summary-row total">
+          <span>Total</span>
+          <span id="cart-grand-total">₵50.00</span>
+        </div>
+      </div>
+
+      <!-- Sticky Footer -->
+      <div class="checkout__footer">
+        <button id="whatsapp-checkout" class="checkout-btn">
+          Checkout via WhatsApp
+        </button>
+      </div>
+    </aside>
+
+    <!-- Cart Popup -->
+
+    <div id="cart-popup" class="popup">Item added to cart!</div>
+
+    <!-- Scripts -->
+    <script src="https://unpkg.com/lucide@latest"></script>
+
+    <script src="app.js"></script>
+  </body>
+</html>
